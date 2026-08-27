@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C5D1BE"/>
+      <stop offset="100%" style="stop-color:#A8B5A0"/>
+    </linearGradient>
+  </defs>
+  <rect fill="url(#bg)" width="1200" height="900"/>
+  <!-- Decorative everyday pattern -->
+  <g opacity="0.4" fill="none" stroke="#5A6B50" stroke-width="2">
+    <circle cx="600" cy="400" r="180"/>
+    <circle cx="600" cy="400" r="140"/>
+    <circle cx="600" cy="400" r="100"/>
+    <path d="M600 220 Q650 310 600 400 Q550 310 600 220Z"/>
+    <path d="M600 580 Q650 490 600 400 Q550 490 600 580Z"/>
+    <path d="M420 400 Q510 350 600 400 Q510 450 420 400Z"/>
+    <path d="M780 400 Q690 350 600 400 Q690 450 780 400Z"/>
+  </g>
+  <text fill="#2D3D25" font-family="Georgia, serif" font-size="42" font-weight="bold" text-anchor="middle" x="600" y="100">Everyday Elegance</text>
+  <text fill="#5A6B50" font-family="Georgia, serif" font-size="18" text-anchor="middle" x="600" y="860" letter-spacing="5">VERSATILE CHIKANKARI FOR DAILY WEAR</text>
+</svg>

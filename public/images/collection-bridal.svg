@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4C4B0"/>
+      <stop offset="100%" style="stop-color:#C0AE98"/>
+    </linearGradient>
+  </defs>
+  <rect fill="url(#bg)" width="1200" height="900"/>
+  <!-- Decorative bridal pattern -->
+  <g opacity="0.4" fill="none" stroke="#7A5C45" stroke-width="2">
+    <circle cx="600" cy="400" r="200"/>
+    <circle cx="600" cy="400" r="160"/>
+    <circle cx="600" cy="400" r="120"/>
+    <path d="M600 200 Q660 300 600 400 Q540 300 600 200Z"/>
+    <path d="M600 600 Q660 500 600 400 Q540 500 600 600Z"/>
+    <path d="M400 400 Q500 340 600 400 Q500 460 400 400Z"/>
+    <path d="M800 400 Q700 340 600 400 Q700 460 800 400Z"/>
+  </g>
+  <text fill="#3D2E1F" font-family="Georgia, serif" font-size="42" font-weight="bold" text-anchor="middle" x="600" y="100">Bridal Chikankari</text>
+  <text fill="#7A5C45" font-family="Georgia, serif" font-size="18" text-anchor="middle" x="600" y="860" letter-spacing="5">HAND-EMBROIDERED WEDDING WEAR</text>
+</svg>

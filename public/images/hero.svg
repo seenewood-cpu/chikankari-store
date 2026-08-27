@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4CFC7"/>
+      <stop offset="100%" style="stop-color:#C0B8AE"/>
+    </linearGradient>
+  </defs>
+  <rect fill="url(#bg)" width="1400" height="900"/>
+  <!-- Decorative embroidery pattern -->
+  <g opacity="0.35" fill="none" stroke="#6B5B4E" stroke-width="2">
+    <circle cx="700" cy="400" r="180"/>
+    <circle cx="700" cy="400" r="140"/>
+    <circle cx="700" cy="400" r="100"/>
+    <!-- Petal pattern -->
+    <path d="M700 220 Q750 300 700 400 Q650 300 700 220Z"/>
+    <path d="M700 580 Q750 500 700 400 Q650 500 700 580Z"/>
+    <path d="M520 400 Q600 350 700 400 Q600 450 520 400Z"/>
+    <path d="M880 400 Q800 350 700 400 Q800 450 880 400Z"/>
+    <!-- Corner ornaments -->
+    <path d="M100 100 Q200 150 150 200 Q100 150 100 100Z"/>
+    <path d="M1300 100 Q1200 150 1250 200 Q1300 150 1300 100Z"/>
+    <path d="M100 800 Q200 750 150 700 Q100 750 100 800Z"/>
+    <path d="M1300 800 Q1200 750 1250 700 Q1300 750 1300 800Z"/>
+  </g>
+  <!-- Text -->
+  <text fill="#3D2E1F" font-family="Georgia, serif" font-size="80" font-weight="bold" text-anchor="middle" x="700" y="380" opacity="0.9">Noor</text>
+  <text fill="#6B5B4E" font-family="Georgia, serif" font-size="28" text-anchor="middle" x="700" y="440" letter-spacing="10">CHIKANKARI</text>
+  <text fill="#8B7355" font-family="Georgia, serif" font-size="16" text-anchor="middle" x="700" y="480" letter-spacing="5">HANDCRAFTED IN LUCKNOW</text>
+</svg>
